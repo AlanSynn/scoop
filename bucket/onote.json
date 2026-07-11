@@ -1,0 +1,21 @@
+{
+    "version": "0.3.0",
+    "description": "Terminal-native, Obsidian-compatible Markdown vault client",
+    "homepage": "https://github.com/AlanSynn/onote",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AlanSynn/onote/releases/download/v0.3.0/onote-x86_64-pc-windows-msvc.zip",
+            "hash": "3d68f28dad026b2f00406265a0701a8f21b567269b304844d926e1b8c7a01ad3"
+        }
+    },
+    "bin": "onote.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AlanSynn/onote/releases/download/$version/onote-x86_64-pc-windows-msvc.zip"
+            }
+        }
+    }
+}
